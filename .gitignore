@@ -49,3 +49,6 @@ terraform.rc
 .sf/
 policy.json
 expediente-*.txt
+
+tfplan
+*.tfplan
